@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>6x6 Sudoku</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="game-container">
+    <h1>6×6 Sudoku</h1>
+
+    <table id="sudoku-grid"></table>
+
+    <div class="controls">
+      <button id="check-btn">Check</button>
+      <button id="clear-btn" class="secondary">Clear Errors</button>
+      <button id="reset-btn" class="secondary">Reset</button>
+    </div>
+
+    <div id="message"></div>
+    <div class="reward-section">
+      <h2>Claim Your Reward</h2>
+
+      <div class="field">
+        <label for="wallet-input">Wallet address</label>
+        <input type="text" id="wallet-input" placeholder="Enter your wallet address" />
+      </div>
+
+      <div class="field">
+        <label for="amount-input">Amount</label>
+        <input type="number" id="amount-input" min="1" value="0" />
+      </div>
+
+      <button id="reward-btn">Send Transaction</button>
+
+      <div id="tx-message"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
